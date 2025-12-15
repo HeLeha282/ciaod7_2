@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\Node.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|solutionrelative:ciaod7_2\\Node.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\Node.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|solutionrelative:ciaod7_2\\Node.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\WorkWithTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|solutionrelative:ciaod7_2\\WorkWithTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\WorkWithTree.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|solutionrelative:ciaod7_2\\WorkWithTree.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\ciaod7_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5F93C9D4-6EB8-4B41-A8B6-2B849BB58251}|ciaod7_2\\ciaod7_2.vcxproj|solutionrelative:ciaod7_2\\ciaod7_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Node.h",
+              "DocumentMoniker": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\Node.h",
+              "RelativeDocumentMoniker": "ciaod7_2\\Node.h",
+              "ToolTip": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\Node.h",
+              "RelativeToolTip": "ciaod7_2\\Node.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-14T23:52:41.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Node.cpp",
+              "DocumentMoniker": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\Node.cpp",
+              "RelativeDocumentMoniker": "ciaod7_2\\Node.cpp",
+              "ToolTip": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\Node.cpp",
+              "RelativeToolTip": "ciaod7_2\\Node.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-14T19:46:05.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WorkWithTree.h",
+              "DocumentMoniker": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\WorkWithTree.h",
+              "RelativeDocumentMoniker": "ciaod7_2\\WorkWithTree.h",
+              "ToolTip": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\WorkWithTree.h",
+              "RelativeToolTip": "ciaod7_2\\WorkWithTree.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-14T19:44:15.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkWithTree.cpp",
+              "DocumentMoniker": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\WorkWithTree.cpp",
+              "RelativeDocumentMoniker": "ciaod7_2\\WorkWithTree.cpp",
+              "ToolTip": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\WorkWithTree.cpp",
+              "RelativeToolTip": "ciaod7_2\\WorkWithTree.cpp",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-14T19:44:08.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ciaod7_2.cpp",
+              "DocumentMoniker": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\ciaod7_2.cpp",
+              "RelativeDocumentMoniker": "ciaod7_2\\ciaod7_2.cpp",
+              "ToolTip": "C:\\Users\\Lesha\\Desktop\\\u041C\u0418\u0420\u042D\u0410\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0421\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B \u0438 \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u044B \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0438 \u0434\u0430\u043D\u043D\u044B\u0445\\ciaod7_2\\ciaod7_2\\ciaod7_2\\ciaod7_2.cpp",
+              "RelativeToolTip": "ciaod7_2\\ciaod7_2.cpp",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T08:27:48.105Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
